@@ -1,0 +1,19 @@
+## Build outputs
+*.exe
+*.o
+*.obj
+*.a
+*.dll
+*.so
+*.dylib
+
+## Build directories
+build/
+cmake-build-*/
+
+## Generated / test artifacts
+*.pcap
+
+## OS/editor junk
+.DS_Store
+Thumbs.db
